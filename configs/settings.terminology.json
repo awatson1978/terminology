@@ -1,0 +1,27 @@
+{
+  "public": {
+    "title": "Honeycomb with Terminology",
+    "terminology": {
+      "enabled": true,
+      "showInSidebar": true,
+      "enableWebLLM": false
+    },
+    "defaults": {
+      "route": "/terminology",
+      "landingPage": "/terminology"
+    }
+  },
+  "private": {
+    "terminology": {
+      "autoLoadOnStartup": true,
+      "embeddingProvider": "fake",
+      "openai": {
+        "model": "text-embedding-3-small"
+      },
+      "ollama": {
+        "baseUrl": "http://localhost:11434",
+        "model": "nomic-embed-text"
+      }
+    }
+  }
+}
